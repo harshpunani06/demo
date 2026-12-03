@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 sdhbfhakfiuhsnjngifodsjbggfsdhgbftgh
 fhteyh
 h
@@ -14,3 +15,21 @@ fgk
 
 k
 gh
+=======
+sdhbfhakfiuhsnjngifodsjbggfsdhgbftgh
+fhteyh
+h
+dfgh
+dg
+hj
+gfdhj
+egtyj
+dg
+hjk
+dhgk
+h
+fgk
+
+k
+gh
+>>>>>>> eba3f9a81d6a64ea13e818e1c97edf69d8d3d2b4
